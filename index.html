@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haven | Interior Decor Gallery</title>
+ <link rel="icon" type="image/png" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="home">
+  <a class="logo" href="#home"> <img src="logo.png" alt="Haven Logo"> </a>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <p class="eyebrow">INTERIOR DECOR</p>
+  <h2>Design a home you love coming back to</h2>
+  <p>Browse inspiring rooms, cozy corners and clever decor ideas for every space in your home.</p>
+  <a class="btn" href="#gallery">View Gallery</a>
+</header>
+
+<section class="section" id="gallery">
+  <div class="head">
+    <small>OUR WORK</small>
+    <h2>Room Inspiration</h2>
+    <p>Pick a room type to see ideas for that space.</p>
+  </div>
+
+  <input class="filter-radio" type="radio" name="filter" id="f-all" checked>
+  <input class="filter-radio" type="radio" name="filter" id="f-living">
+  <input class="filter-radio" type="radio" name="filter" id="f-bedroom">
+  <input class="filter-radio" type="radio" name="filter" id="f-kitchen">
+  <input class="filter-radio" type="radio" name="filter" id="f-workspace">
+
+  <div class="filters">
+    <label for="f-all">All Rooms</label>
+    <label for="f-living">Living Room</label>
+    <label for="f-bedroom">Bedroom</label>
+    <label for="f-kitchen">Kitchen</label>
+    <label for="f-workspace">Workspace</label>
+  </div>
+
+ 
+  <div class="grid">
+    <a class="card" data-cat="living" href="#room-1">
+      <img src="living room.jfif" alt="Cozy Living Room"><div class="info"><h3>Cozy Living Room</h3><p>Living Room</p></div>
+    </a>
+    <a class="card" data-cat="bedroom" href="#room-2">
+      <img src="calm bedroom.jfif" alt="Calm Bedroom"><div class="info"><h3>Calm Bedroom</h3><p>Bedroom</p></div>
+    </a>
+    <a class="card" data-cat="kitchen" href="#room-3">
+      <img src="modern kitchen.jfif" alt="Modern Kitchen"><div class="info"><h3>Modern Kitchen</h3><p>Kitchen</p></div>
+    </a>
+    <a class="card" data-cat="workspace" href="#room-4">
+      <img src="home office.jfif" alt="Home Office"><div class="info"><h3>Home Office</h3><p>Workspace</p></div>
+    </a>
+    <a class="card" data-cat="living" href="#room-5">
+      <img src="Study area.jfif" alt="Reading Nook"><div class="info"><h3>Reading Nook</h3><p>Living Room</p></div>
+    </a>
+    <a class="card" data-cat="bedroom" href="#room-6">
+      <img src="minimal bedroom.jfif" alt="Minimal Bedroom"><div class="info"><h3>Minimal Bedroom</h3><p>Bedroom</p></div>
+    </a>
+    <a class="card" data-cat="kitchen" href="#room-7">
+      <img src="dining corner1.jfif" alt="Dining Corner"><div class="info"><h3>Dining Corner</h3><p>Kitchen</p></div>
+    </a>
+    <a class="card" data-cat="workspace" href="#room-8">
+      <img src="creative studio.jfif" alt="Creative Studio"><div class="info"><h3>Creative Studio</h3><p>Workspace</p></div>
+    </a>
+     <a class="card" data-cat="living" href="#room-1">
+      <img src="living room3.jfif" alt="Cozy Living Room"><div class="info"><h3>Cozy Living Room</h3><p>Living Room</p></div>
+    </a>
+    <a class="card" data-cat="bedroom" href="#room-2">
+      <img src="calm bedroom3.jfif" alt="Calm Bedroom"><div class="info"><h3>Calm Bedroom</h3><p>Bedroom</p></div>
+    </a>
+     <a class="card" data-cat="kitchen" href="#room-3">
+      <img src="modern kitchen3.jfif" alt="Modern Kitchen"><div class="info"><h3>Modern Kitchen</h3><p>Kitchen</p></div>
+    </a>
+     <a class="card" data-cat="workspace" href="#room-4">
+      <img src="home office3.jfif" alt="Home Office"><div class="info"><h3>Home Office</h3><p>Workspace</p></div>
+    </a>
+     <a class="card" data-cat="living" href="#room-5">
+      <img src="Study area3.jfif" alt="Reading Nook"><div class="info"><h3>Reading Nook</h3><p>Living Room</p></div>
+    </a>
+     <a class="card" data-cat="bedroom" href="#room-6">
+      <img src="minimal bedroom3.jfif" alt="Minimal Bedroom"><div class="info"><h3>Minimal Bedroom</h3><p>Bedroom</p></div>
+    </a>
+     <a class="card" data-cat="kitchen" href="#room-7">
+      <img src="dining corner3.jfif" alt="Dining Corner"><div class="info"><h3>Dining Corner</h3><p>Kitchen</p></div>
+    </a>
+     <a class="card" data-cat="workspace" href="#room-8">
+      <img src="creative studio3.jpg" alt="Creative studio"><div class="info"><h3>Creative Studio</h3><p>Workspace</p></div>
+    </a>
+  </div>
+</section>
+
+<div class="lightbox" id="room-1">
+  <a class="x" href="#gallery">&times;</a><a class="arrow prev" href="#room-8">&#10094;</a>
+   <img src="living room2.jfif" alt="Cozy Living Room"><p>Cozy Living Room</p><a class="arrow next" href="#room-2">&#10095;</a>
+</div>
+<div class="lightbox" id="room-2">
+  <a class="x" href="#gallery">&times;</a><a class="arrow prev" href="#room-1">&#10094;</a>
+   <img src="calm bedroom2.jfif" alt="Calm Bedroom"><p>Calm Bedroom</p><a class="arrow next" href="#room-3">&#10095;</a>
+</div>
+<div class="lightbox" id="room-3">
+  <a class="x" href="#gallery">&times;</a><a class="arrow prev" href="#room-2">&#10094;</a>
+   <img src="modern kitchen2.jfif" alt="Modern Kitchen"><p>Modern Kitchen</p><a class="arrow next" href="#room-4">&#10095;</a>
+</div>
+<div class="lightbox" id="room-4">
+  <a class="x" href="#gallery">&times;</a><a class="arrow prev" href="#room-3">&#10094;</a>
+ <img src="home office2.jfif" alt="Home Office"><p>Home Office</p><a class="arrow next" href="#room-5">&#10095;</a>
+</div>
+<div class="lightbox" id="room-5">
+  <a class="x" href="#gallery">&times;</a><a class="arrow prev" href="#room-4">&#10094;</a>
+   <img src="Study area2.jfif" alt="Reading Nook"><p>Reading Nook</p><a class="arrow next" href="#room-6">&#10095;</a>
+</div>
+<div class="lightbox" id="room-6">
+  <a class="x" href="#gallery">&times;</a><a class="arrow prev" href="#room-5">&#10094;</a>
+   <img src="minimal bedroom2.jfif" alt="Minimal Bedroom"><p>Minimal Bedroom</p><a class="arrow next" href="#room-7">&#10095;</a>
+</div>
+<div class="lightbox" id="room-7">
+  <a class="x" href="#gallery">&times;</a><a class="arrow prev" href="#room-6">&#10094;</a>
+   <img src="dining corner2.jfif" alt="Dining Corner"><p>Dining Corner</p><a class="arrow next" href="#room-8">&#10095;</a>
+</div>
+<div class="lightbox" id="room-8">
+  <a class="x" href="#gallery">&times;</a><a class="arrow prev" href="#room-7">&#10094;</a>
+  <img src="creative studio2.jfif" alt="Creative Studio"><p>Creative Studio</p><a class="arrow next" href="#room-1">&#10095;</a>
+</div>
+
+<footer>
+  <h2>Haven<span>.</span></h2>
+  <p>Beautiful spaces, thoughtfully designed.</p>
+  <p>&copy; 2026 Haven. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
